@@ -30,7 +30,7 @@ I enjoy building software, developing custom tools and experimenting with automa
 
 ### Connect
 
-- Discord: **luno-c**
+- Discord: **luno.c**
 
 ---
 
