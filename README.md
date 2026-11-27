@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**luno-c/luno-c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Luno
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Software development, automation & game modding.*
+
+</div>
+
+---
+
+### About
+
+I enjoy building software, developing custom tools and experimenting with automation across different platforms and games.
+
+### Currently Working On
+
+- 🎮 **Minecraft Fabric Client** — A custom client with modular features, custom themes and automation.
+- ⚙️ **Automation Tools** — Developing utilities and systems to automate repetitive tasks.
+- 💻 **Custom Software** — Exploring new ideas and building projects across different areas of development.
+
+### Interests
+
+- Minecraft Client Development
+- Game Modding & Automation
+- Custom Tools & Utilities
+- Account Creation & Management Systems
+- Software Development
+- Reverse Engineering
+
+### Connect
+
+- Discord: **luno-c**
+
+---
+
+<div align="center">
+
+*Always building something.*
+
+</div>
